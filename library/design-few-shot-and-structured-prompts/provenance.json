@@ -1,0 +1,37 @@
+{
+  "skill_id": "design-few-shot-and-structured-prompts",
+  "generated_at": "2026-12-26T05:33:56Z",
+  "pipeline_version": "2.1.0",
+  "sources": [
+    {
+      "book_slug": "google-prompt-engineering",
+      "title": "Prompt Engineering",
+      "author": "Lee Boonstra (Google)",
+      "sha256": "720971199397bc6e15f190169bc245eeed9f561878fd91d3add3c2ac33a6859c",
+      "sha256_of": "source_file",
+      "source_file": "books/google-prompt-engineering.pdf",
+      "reference_file": "references/google-prompt-engineering.md",
+      "reference_sha256": "30c286257572a910b7601261eec6902011684a1f335a3fe8ed752920d42ca1d1"
+    },
+    {
+      "book_slug": "openai-building-agents",
+      "title": "A Practical Guide to Building Agents",
+      "author": "OpenAI",
+      "sha256": "4b975a125f3884443f2b6f4ff121866b6219e418dc9e6fa100308e70032bbaa1",
+      "sha256_of": "source_file",
+      "source_file": "books/openai-building-agents.pdf",
+      "reference_file": "references/openai-building-agents.md",
+      "reference_sha256": "f335947d0af72efc6812384b436dca5e8633d527ea5d1bcc3a5fc4a05b7938eb"
+    }
+  ],
+  "files": {
+    "SKILL.md": "c8f3eb77e144f67212450d9c552e9f037903e00cd9d1d1e168f57e845a7892aa",
+    "references/google-prompt-engineering.md": "30c286257572a910b7601261eec6902011684a1f335a3fe8ed752920d42ca1d1",
+    "references/openai-building-agents.md": "f335947d0af72efc6812384b436dca5e8633d527ea5d1bcc3a5fc4a05b7938eb"
+  },
+  "gates": {
+    "format_check": "pass",
+    "injection_scan": "pass",
+    "portability_check": "pass"
+  }
+}

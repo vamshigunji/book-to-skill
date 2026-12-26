@@ -1,0 +1,26 @@
+{
+  "skill_id": "apply-reasoning-prompt-techniques",
+  "generated_at": "2026-12-26T05:33:56Z",
+  "pipeline_version": "2.1.0",
+  "sources": [
+    {
+      "book_slug": "google-prompt-engineering",
+      "title": "Prompt Engineering",
+      "author": "Lee Boonstra (Google)",
+      "sha256": "720971199397bc6e15f190169bc245eeed9f561878fd91d3add3c2ac33a6859c",
+      "sha256_of": "source_file",
+      "source_file": "books/google-prompt-engineering.pdf",
+      "reference_file": "references/google-prompt-engineering.md",
+      "reference_sha256": "67ee4a8594625ce901520ded7fd74050dcdc8c4f29132a5c8cba4c3d95201230"
+    }
+  ],
+  "files": {
+    "SKILL.md": "0cbe4fda700c3f0e30da2d5823b68c97ce629d5cc62a3520bf1f4b26d0ceb5d3",
+    "references/google-prompt-engineering.md": "67ee4a8594625ce901520ded7fd74050dcdc8c4f29132a5c8cba4c3d95201230"
+  },
+  "gates": {
+    "format_check": "pass",
+    "injection_scan": "pass",
+    "portability_check": "pass"
+  }
+}

@@ -1,0 +1,10 @@
+# Source books and text extracted from them (keep local)
+books/
+staging/*
+!staging/.gitkeep
+registry/books.db*
+
+__pycache__/
+*.pyc
+.DS_Store
+.env

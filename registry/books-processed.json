@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "books": [
+    {
+      "slug": "google-prompt-engineering",
+      "title": "Prompt Engineering",
+      "author": "Lee Boonstra (Google)",
+      "input_path": "books/google-prompt-engineering.pdf",
+      "processed_at": "2026-12-25T20:51:07-08:00",
+      "chapters_total": 4,
+      "chapters_core": 4,
+      "skills_created": [
+        "configure-llm-sampling-and-output",
+        "design-few-shot-and-structured-prompts",
+        "apply-reasoning-prompt-techniques",
+        "react-and-tool-use-reasoning"
+      ],
+      "skills_updated": []
+    },
+    {
+      "slug": "openai-building-agents",
+      "title": "A Practical Guide to Building Agents",
+      "author": "OpenAI",
+      "input_path": "books/openai-building-agents.pdf",
+      "processed_at": "2026-12-25T20:52:57-08:00",
+      "chapters_total": 3,
+      "chapters_core": 1,
+      "skills_created": [
+        "design-agent-orchestration",
+        "design-layered-agent-guardrails"
+      ],
+      "skills_updated": [
+        "design-few-shot-and-structured-prompts",
+        "react-and-tool-use-reasoning",
+        "configure-llm-sampling-and-output"
+      ]
+    }
+  ]
+}

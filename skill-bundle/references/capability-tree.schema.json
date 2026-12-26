@@ -1,0 +1,205 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://book-to-skills.local/capability-tree.schema.json",
+  "title": "Book-to-Skills Capability Tree",
+  "description": "Three-level tree: Domain -> Capability/Job -> Atomic Artifacts. A capability maps to exactly one skill (SKILL.md). Atomic artifacts live inside that skill or its references/<book-slug>.md files.",
+  "type": "object",
+  "required": [
+    "book_slug",
+    "domains"
+  ],
+  "properties": {
+    "book_slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "generated_at": {
+      "type": "string"
+    },
+    "domains": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/domain"
+      }
+    }
+  },
+  "$defs": {
+    "triage_label": {
+      "type": "string",
+      "enum": [
+        "core-method",
+        "case-study",
+        "philosophy",
+        "front-matter",
+        "pending"
+      ]
+    },
+    "merge_decision": {
+      "type": "string",
+      "enum": [
+        "new",
+        "duplicate",
+        "refinement",
+        "contradiction",
+        "pending"
+      ],
+      "description": "Result of comparing this capability with registry/capability-index.json. duplicate = reinforces existing rule; refinement = adds an edge case or condition; contradiction = becomes a decision branch; new = create a skill."
+    },
+    "source": {
+      "type": "object",
+      "required": [
+        "book_slug"
+      ],
+      "properties": {
+        "book_slug": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        },
+        "author": {
+          "type": "string"
+        },
+        "chapters": {
+          "type": "array",
+          "items": {
+            "type": [
+              "integer",
+              "string"
+            ]
+          }
+        },
+        "pages": {
+          "type": "string"
+        }
+      }
+    },
+    "domain": {
+      "type": "object",
+      "description": "Level 1. Maps to a specialist agent or skill family.",
+      "required": [
+        "id",
+        "name",
+        "capabilities"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+        },
+        "name": {
+          "type": "string"
+        },
+        "description": {
+          "type": "string"
+        },
+        "agent": {
+          "type": "string",
+          "description": "Optional specialist agent that owns this domain."
+        },
+        "capabilities": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/capability"
+          }
+        }
+      }
+    },
+    "capability": {
+      "type": "object",
+      "description": "Level 2. One job-to-be-done = one skill. Split only when trigger AND output differ.",
+      "required": [
+        "id",
+        "job_title",
+        "trigger",
+        "skill_id",
+        "artifacts"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+        },
+        "job_title": {
+          "type": "string",
+          "description": "Verb-led job, e.g. 'Anchor a price in a negotiation'."
+        },
+        "trigger": {
+          "type": "string",
+          "description": "When a user task should load this skill."
+        },
+        "output": {
+          "type": "string",
+          "description": "What applying the skill produces."
+        },
+        "skill_id": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+        },
+        "triage_label": {
+          "$ref": "#/$defs/triage_label"
+        },
+        "merge_decision": {
+          "$ref": "#/$defs/merge_decision"
+        },
+        "matched_capability_id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Existing capability id when merging."
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/source"
+          }
+        },
+        "artifacts": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/artifact"
+          }
+        }
+      }
+    },
+    "artifact": {
+      "type": "object",
+      "description": "Level 3. Atomic unit placed into the skill's steps or a reference file.",
+      "required": [
+        "type",
+        "content"
+      ],
+      "properties": {
+        "type": {
+          "type": "string",
+          "enum": [
+            "checklist",
+            "script",
+            "decision-rule",
+            "heuristic",
+            "template",
+            "worked-example",
+            "anti-pattern",
+            "formula",
+            "table"
+          ]
+        },
+        "content": {
+          "type": "string"
+        },
+        "destination": {
+          "type": "string",
+          "enum": [
+            "SKILL.md",
+            "references"
+          ],
+          "default": "SKILL.md"
+        },
+        "source": {
+          "$ref": "#/$defs/source"
+        }
+      }
+    }
+  }
+}

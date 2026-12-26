@@ -1,0 +1,37 @@
+{
+  "skill_id": "react-and-tool-use-reasoning",
+  "generated_at": "2026-12-26T05:33:56Z",
+  "pipeline_version": "2.1.0",
+  "sources": [
+    {
+      "book_slug": "google-prompt-engineering",
+      "title": "Prompt Engineering",
+      "author": "Lee Boonstra (Google)",
+      "sha256": "720971199397bc6e15f190169bc245eeed9f561878fd91d3add3c2ac33a6859c",
+      "sha256_of": "source_file",
+      "source_file": "books/google-prompt-engineering.pdf",
+      "reference_file": "references/google-prompt-engineering.md",
+      "reference_sha256": "cfcb2b7d7f4079469320be774bd7164def9406a57409dfae986fb70a0e31103b"
+    },
+    {
+      "book_slug": "openai-building-agents",
+      "title": "A Practical Guide to Building Agents",
+      "author": "OpenAI",
+      "sha256": "4b975a125f3884443f2b6f4ff121866b6219e418dc9e6fa100308e70032bbaa1",
+      "sha256_of": "source_file",
+      "source_file": "books/openai-building-agents.pdf",
+      "reference_file": "references/openai-building-agents.md",
+      "reference_sha256": "df6022d3db23b08864e74282a0f7826378b13628d407a1916a34ba677ad10440"
+    }
+  ],
+  "files": {
+    "SKILL.md": "f8dbd23776dc3d8530e36c0c666d8400b0fd26c79d815aad867085ede66d3aed",
+    "references/google-prompt-engineering.md": "cfcb2b7d7f4079469320be774bd7164def9406a57409dfae986fb70a0e31103b",
+    "references/openai-building-agents.md": "df6022d3db23b08864e74282a0f7826378b13628d407a1916a34ba677ad10440"
+  },
+  "gates": {
+    "format_check": "pass",
+    "injection_scan": "pass",
+    "portability_check": "pass"
+  }
+}

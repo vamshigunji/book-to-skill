@@ -1,0 +1,104 @@
+{
+  "version": 1,
+  "updated_at": "2026-12-25T20:52:57-08:00",
+  "domains": [
+    {
+      "id": "agent-engineering",
+      "name": "agent-engineering",
+      "capability_ids": [
+        "agents-layered-guardrails",
+        "agents-orchestration-design"
+      ],
+      "capability_count": 2
+    },
+    {
+      "id": "prompt-engineering",
+      "name": "prompt-engineering",
+      "capability_ids": [
+        "prompting-configure-llm-output",
+        "prompting-few-shot-and-examples",
+        "prompting-react-tool-use",
+        "prompting-reasoning-techniques"
+      ],
+      "capability_count": 4
+    }
+  ],
+  "capabilities": [
+    {
+      "id": "prompting-configure-llm-output",
+      "domain": "prompt-engineering",
+      "job_title": "Configure LLM sampling and output length, and select models",
+      "skill_id": "configure-llm-sampling-and-output",
+      "trigger": "Choosing or debugging temperature, top-K, top-P, max output tokens, or which model runs a task",
+      "source_books": [
+        "google-prompt-engineering",
+        "openai-building-agents"
+      ],
+      "last_updated": "2026-12-25T20:52:56-08:00",
+      "status": "active"
+    },
+    {
+      "id": "prompting-few-shot-and-examples",
+      "domain": "prompt-engineering",
+      "job_title": "Design zero-shot, one-shot, few-shot, structured prompts, and agent instructions",
+      "skill_id": "design-few-shot-and-structured-prompts",
+      "trigger": "Writing or revising a prompt or agent instructions where examples, role, context, edge cases, or JSON structure matter",
+      "source_books": [
+        "google-prompt-engineering",
+        "openai-building-agents"
+      ],
+      "last_updated": "2026-12-25T20:52:56-08:00",
+      "status": "active"
+    },
+    {
+      "id": "prompting-reasoning-techniques",
+      "domain": "prompt-engineering",
+      "job_title": "Apply step-back, chain-of-thought, self-consistency, or tree-of-thoughts",
+      "skill_id": "apply-reasoning-prompt-techniques",
+      "trigger": "A reasoning task where a direct answer is unreliable",
+      "source_books": [
+        "google-prompt-engineering"
+      ],
+      "last_updated": "2026-12-25T20:51:06-08:00",
+      "status": "active"
+    },
+    {
+      "id": "prompting-react-tool-use",
+      "domain": "prompt-engineering",
+      "job_title": "Prompt a ReAct reason-and-act tool loop",
+      "skill_id": "react-and-tool-use-reasoning",
+      "trigger": "A task that alternates reasoning with external tool actions",
+      "source_books": [
+        "google-prompt-engineering",
+        "openai-building-agents"
+      ],
+      "last_updated": "2026-12-25T20:52:56-08:00",
+      "status": "active"
+    },
+    {
+      "id": "agents-orchestration-design",
+      "domain": "agent-engineering",
+      "job_title": "Choose single-agent or multi-agent orchestration",
+      "skill_id": "design-agent-orchestration",
+      "trigger": "Deciding whether a workflow needs an agent and how agents should be orchestrated",
+      "source_books": [
+        "openai-building-agents"
+      ],
+      "last_updated": "2026-12-25T20:52:56-08:00",
+      "status": "active"
+    },
+    {
+      "id": "agents-layered-guardrails",
+      "domain": "agent-engineering",
+      "job_title": "Design layered agent guardrails and human escalation",
+      "skill_id": "design-layered-agent-guardrails",
+      "trigger": "An agent needs layered protection or human intervention for risky actions",
+      "source_books": [
+        "openai-building-agents",
+        "google-prompt-engineering"
+      ],
+      "last_updated": "2026-12-25T20:52:57-08:00",
+      "status": "active"
+    }
+  ]
+}

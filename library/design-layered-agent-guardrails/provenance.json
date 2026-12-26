@@ -1,0 +1,37 @@
+{
+  "skill_id": "design-layered-agent-guardrails",
+  "generated_at": "2026-12-26T05:33:56Z",
+  "pipeline_version": "2.1.0",
+  "sources": [
+    {
+      "book_slug": "google-prompt-engineering",
+      "title": "Prompt Engineering",
+      "author": "Lee Boonstra (Google)",
+      "sha256": "720971199397bc6e15f190169bc245eeed9f561878fd91d3add3c2ac33a6859c",
+      "sha256_of": "source_file",
+      "source_file": "books/google-prompt-engineering.pdf",
+      "reference_file": "references/google-prompt-engineering.md",
+      "reference_sha256": "39999b4b9dfffb70f45704a23aec1c7e38b7438f089cd743095924f10f43f0d0"
+    },
+    {
+      "book_slug": "openai-building-agents",
+      "title": "A Practical Guide to Building Agents",
+      "author": "OpenAI",
+      "sha256": "4b975a125f3884443f2b6f4ff121866b6219e418dc9e6fa100308e70032bbaa1",
+      "sha256_of": "source_file",
+      "source_file": "books/openai-building-agents.pdf",
+      "reference_file": "references/openai-building-agents.md",
+      "reference_sha256": "87faa797599328a0cf81a7acd7054638054da52f9e438f66aa9f760200b1808d"
+    }
+  ],
+  "files": {
+    "SKILL.md": "a866c3c3c71df290fbb6bfcb527b52fc2b4e8bca1622a2f440cdef7c2b18a3a4",
+    "references/google-prompt-engineering.md": "39999b4b9dfffb70f45704a23aec1c7e38b7438f089cd743095924f10f43f0d0",
+    "references/openai-building-agents.md": "87faa797599328a0cf81a7acd7054638054da52f9e438f66aa9f760200b1808d"
+  },
+  "gates": {
+    "format_check": "pass",
+    "injection_scan": "pass",
+    "portability_check": "pass"
+  }
+}

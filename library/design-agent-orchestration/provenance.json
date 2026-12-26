@@ -1,0 +1,26 @@
+{
+  "skill_id": "design-agent-orchestration",
+  "generated_at": "2026-12-26T05:33:56Z",
+  "pipeline_version": "2.1.0",
+  "sources": [
+    {
+      "book_slug": "openai-building-agents",
+      "title": "A Practical Guide to Building Agents",
+      "author": "OpenAI",
+      "sha256": "4b975a125f3884443f2b6f4ff121866b6219e418dc9e6fa100308e70032bbaa1",
+      "sha256_of": "source_file",
+      "source_file": "books/openai-building-agents.pdf",
+      "reference_file": "references/openai-building-agents.md",
+      "reference_sha256": "e55a803dc6bfafbbb5b639cfebf61b61bb7689451aa6dcf06efbfe5f1a059577"
+    }
+  ],
+  "files": {
+    "SKILL.md": "ab1d2153149a8894659dcf732e333f964df550b2b2c274a5572ee1871ad10a08",
+    "references/openai-building-agents.md": "e55a803dc6bfafbbb5b639cfebf61b61bb7689451aa6dcf06efbfe5f1a059577"
+  },
+  "gates": {
+    "format_check": "pass",
+    "injection_scan": "pass",
+    "portability_check": "pass"
+  }
+}
